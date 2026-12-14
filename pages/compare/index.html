@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparación de arXiv y Scopus</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./compare.js" defer></script>
+</head>
+<body class="comparison-page">
+<main class="comparison" data-review-url="https://devmachine.tail31d281.ts.net:8443/compare">
+  <h1 class="visually-hidden">Comparación de arXiv y Scopus</h1>
+  <p id="compare-status" role="status">Cargando gráficas…</p>
+  <div class="comparison-charts">
+    <section class="pane compare-panel" aria-labelledby="compare-arxiv" data-chart="arxiv">
+      <header class="pane-header compare-heading">
+        <h2 id="compare-arxiv"><a href="https://devmachine.tail31d281.ts.net:8443/arxiv">arXiv</a></h2>
+        <span class="compare-version"></span>
+      </header>
+      <ol class="compare-bars" aria-label="Códigos de arXiv por cantidad de documentos"></ol>
+    </section>
+    <section class="pane compare-panel" aria-labelledby="compare-scopus" data-chart="scopus">
+      <header class="pane-header compare-heading">
+        <h2 id="compare-scopus"><a href="https://devmachine.tail31d281.ts.net:8443/scopus">Scopus</a></h2>
+        <span class="compare-version"></span>
+      </header>
+      <ol class="compare-bars" aria-label="Códigos de Scopus por cantidad de documentos"></ol>
+    </section>
+    <section class="pane compare-panel compare-fusion" aria-labelledby="compare-rrf" data-chart="rrf">
+      <header class="pane-header compare-heading">
+        <h2 id="compare-rrf">Ranking RRF</h2>
+        <a class="compare-version" href="https://doi.org/10.1145/1571941.1572114" target="_blank" rel="noopener noreferrer" aria-label="Método Reciprocal Rank Fusion, k igual a 60">k = 60</a>
+      </header>
+      <ol class="compare-bars" aria-label="Códigos por puntuación RRF"></ol>
+    </section>
+    <section class="pane compare-panel compare-families" aria-labelledby="compare-families" data-chart="families">
+      <header class="pane-header compare-heading">
+        <h2 id="compare-families">Temas</h2>
+        <span class="compare-version">Cobertura media</span>
+        <a id="compare-download" href="./temas.pdf" download="temas-mtgenai.pdf" hidden>Descargar PDF</a>
+      </header>
+      <ol class="compare-bars" aria-label="Familias por cobertura media en arXiv y Scopus"></ol>
+    </section>
+  </div>
+</main>
+<div id="compare-tooltip" role="dialog" aria-labelledby="compare-popup-heading" hidden></div>
+</body>
+</html>
